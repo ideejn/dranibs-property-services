@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Dranibs Property Services Inc. | Property care in British Columbia</title>
+    <title>Dranibs Property Services Inc. | Property care on Vancouver Island</title>
     <meta
       name="description"
-      content="Dranibs Property Services Inc. provides cleaning, lawn care, exterior cleaning, repairs, painting, seasonal work, junk removal, rental turnover, inspections, and contractor coordination in British Columbia."
+      content="Dranibs Property Services Inc. provides cleaning, lawn care, exterior cleaning, repairs, painting, seasonal work, junk removal, rental turnover, inspections, and contractor coordination across Vancouver Island and environs, 24 hours a day."
     />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -48,12 +48,12 @@
       <section class="hero" id="top">
         <div class="wrap hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow">British Columbia · BC1610613</p>
+            <p class="eyebrow">Vancouver Island and environs · Open 24 hours</p>
             <h1>Property care that keeps homes, rentals, and workplaces ready.</h1>
             <p class="lede">
               Dranibs Property Services Inc. handles cleaning, groundskeeping, repairs,
-              seasonal work, and turnover support so owners and managers can keep
-              properties in good order.
+              seasonal work, and turnover support across Vancouver Island and nearby
+              communities, any hour of the day.
             </p>
             <div class="hero-actions">
               <a class="btn btn-primary" href="#quote">Request a quote</a>
@@ -63,10 +63,10 @@
           <aside class="hero-panel" aria-label="What we cover">
             <p class="panel-kicker">One company for the work around the property</p>
             <ul>
+              <li>Vancouver Island and environs</li>
+              <li>Available 24 hours</li>
               <li>Residential, rental, and workplace properties</li>
-              <li>Routine care and between-tenant turnover</li>
-              <li>Seasonal cleanup, snow, and exterior washing</li>
-              <li>Coordination when a licensed trade is needed</li>
+              <li>Routine care, turnover, and seasonal work</li>
             </ul>
           </aside>
         </div>
@@ -75,16 +75,16 @@
       <section class="trust">
         <div class="wrap trust-grid">
           <article>
+            <h2>Vancouver Island</h2>
+            <p>Serving Vancouver Island and environs, including nearby communities around the Island.</p>
+          </article>
+          <article>
+            <h2>Open 24 hours</h2>
+            <p>Quote requests and service calls are accepted at any hour, including evenings and weekends.</p>
+          </article>
+          <article>
             <h2>Incorporated in B.C.</h2>
-            <p>Dranibs Property Services Inc. is an active British Columbia company, incorporation number 1610613.</p>
-          </article>
-          <article>
-            <h2>Clear service list</h2>
-            <p>Ten defined services, from cleaning and lawn care to inspections and contractor coordination.</p>
-          </article>
-          <article>
-            <h2>Quote first</h2>
-            <p>Tell us the property, the work, and the timing. We confirm scope before the job starts.</p>
+            <p>Dranibs Property Services Inc. is an active British Columbia company serving Vancouver Island and environs.</p>
           </article>
         </div>
       </section>
@@ -161,8 +161,9 @@
             <h2>A British Columbia company for practical property work.</h2>
             <p>
               Dranibs Property Services Inc. was incorporated in British Columbia on
-              2 October 2026. The company is set up to take on the everyday work that
-              keeps a property clean, usable, and ready for the next occupant.
+              2 October 2026. The company serves Vancouver Island and environs and
+              takes on the everyday work that keeps a property clean, usable, and
+              ready for the next occupant.
             </p>
             <p>
               Owners, landlords, and workplace managers can book one service or a
@@ -195,6 +196,14 @@
               <div>
                 <dt>Jurisdiction</dt>
                 <dd>British Columbia, Canada</dd>
+              </div>
+              <div>
+                <dt>Service area</dt>
+                <dd>Vancouver Island and environs</dd>
+              </div>
+              <div>
+                <dt>Hours</dt>
+                <dd>24 hours</dd>
               </div>
             </dl>
           </div>
@@ -238,14 +247,18 @@
             <p class="eyebrow">Quote</p>
             <h2>Tell us what the property needs.</h2>
             <p>
-              Use the form to list the services, the city, and how to reach you.
-              We will follow up to confirm availability and scope.
+              Use the form to list the services, the community, and how to reach you.
+              We serve Vancouver Island and environs, 24 hours a day.
             </p>
             <p class="contact-note" id="contact-note">
               Include your email or phone in the form so we can reply with availability and next steps.
             </p>
           </div>
           <form class="quote-form" id="quote-form" novalidate>
+            <div hidden>
+              <label for="website">Leave this empty</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
             <div class="field">
               <label for="name">Name</label>
               <input id="name" name="name" type="text" autocomplete="name" required />
@@ -262,8 +275,8 @@
             </div>
             <div class="field-row">
               <div class="field">
-                <label for="city">City</label>
-                <input id="city" name="city" type="text" autocomplete="address-level2" required />
+                <label for="city">City or community</label>
+                <input id="city" name="city" type="text" autocomplete="address-level2" required placeholder="Victoria, Nanaimo, Campbell River..." />
               </div>
               <div class="field">
                 <label for="property">Property type</label>
@@ -297,10 +310,10 @@
               <label for="message">Job details</label>
               <textarea id="message" name="message" rows="4" required placeholder="Timing, access notes, and anything else we should know."></textarea>
             </div>
-            <p class="form-error" id="form-error" hidden></p>
+            <p class="form-error" id="form-error" role="alert" hidden></p>
             <button class="btn btn-primary" type="submit">Send quote request</button>
-            <p class="form-success" id="form-success" hidden>
-              Thank you. Your quote request is complete. We will follow up using the contact details you provided.
+            <p class="form-success" id="form-success" role="status" hidden>
+              Thank you. Your quote request has been sent. We will follow up using the contact details you provided.
             </p>
           </form>
         </div>
@@ -311,6 +324,7 @@
       <div class="wrap footer-inner">
         <div>
           <strong>Dranibs Property Services Inc.</strong>
+          <p>Vancouver Island and environs · Open 24 hours</p>
           <p>British Columbia company no. 1610613</p>
         </div>
         <nav aria-label="Footer">

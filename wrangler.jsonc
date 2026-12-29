@@ -1,0 +1,12 @@
+{
+  "name": "dranibs-property-services",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-29",
+  "assets": { "directory": "./public/" },
+  // The inbox that receives quote requests is stored in Cloudflare as a
+  // secret named QUOTE_TO, so it is never visible in this repository.
+  "send_email": [
+    { "name": "EMAIL", "allowed_sender_addresses": ["quotes@dranibsproperty.com"] }
+  ],
+  "observability": { "enabled": true }
+}

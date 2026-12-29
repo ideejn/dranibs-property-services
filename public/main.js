@@ -16,7 +16,7 @@ nav?.querySelectorAll("a").forEach((link) => {
   });
 });
 
-form?.addEventListener("submit", (event) => {
+form?.addEventListener("submit", async (event) => {
   event.preventDefault();
   errorEl.hidden = true;
   successEl.hidden = true;
@@ -30,7 +30,7 @@ form?.addEventListener("submit", (event) => {
   const services = data.getAll("services");
 
   if (!name || !email || !city || !property || !message) {
-    errorEl.textContent = "Please complete name, email, city, property type, and job details.";
+    errorEl.textContent = "Please complete name, email, city or community, property type, and job details.";
     errorEl.hidden = false;
     return;
   }
@@ -47,6 +47,25 @@ form?.addEventListener("submit", (event) => {
     return;
   }
 
-  successEl.hidden = false;
-  form.reset();
+  const button = form.querySelector('button[type="submit"]');
+  const label = button.textContent;
+  button.disabled = true;
+  button.textContent = "Sending...";
+
+  try {
+    const response = await fetch("/api/quote", { method: "POST", body: data });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok || !result.ok) throw new Error(result.error);
+    successEl.hidden = false;
+    form.reset();
+  } catch (error) {
+    // Network failures are TypeErrors with browser-specific wording.
+    errorEl.textContent =
+      (!(error instanceof TypeError) && error.message) ||
+      "Sorry, your request could not be sent. Please check your connection and try again.";
+    errorEl.hidden = false;
+  } finally {
+    button.disabled = false;
+    button.textContent = label;
+  }
 });

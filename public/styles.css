@@ -224,6 +224,7 @@ a {
 
 /* Hero */
 .hero {
+  position: relative;
   display: grid;
   grid-template-columns: 1fr 1fr;
   min-height: min(620px, calc(100vh - 76px));
@@ -253,9 +254,12 @@ a {
 }
 
 .hero-art {
-  display: block;
-  width: 100%;
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 50%;
   height: 100%;
+  object-fit: cover;
+  object-position: 62% 50%;
 }
 
 /* Sections */
@@ -535,11 +539,10 @@ textarea {
   }
 
   .hero-art {
+    position: static;
+    display: block;
+    width: 100%;
     height: clamp(260px, 62vw, 460px);
-  }
-
-  .sun {
-    display: none;
   }
 
   .steps {

@@ -3,6 +3,11 @@
   "main": "src/index.js",
   "compatibility_date": "2026-12-29",
   "assets": { "directory": "./public/" },
+  "routes": [
+    { "pattern": "dranibsproperty.com", "custom_domain": true },
+    { "pattern": "www.dranibsproperty.com", "custom_domain": true }
+  ],
+  "workers_dev": true,
   // The inbox that receives quote requests is stored in Cloudflare as a
   // secret named QUOTE_TO, so it is never visible in this repository.
   "send_email": [
